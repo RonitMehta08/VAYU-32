@@ -1,4 +1,8 @@
-<h1 align="center">VAYU-32</h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./docs/vayu.png">
+  <img src="./docs/vayu.gif" width="100%" alt="VAYU-32 — Flight Data Logger. A powered paraglider crosses a mountain lake at sunset while a cat watches from the ridge.">
+</picture>
+
 <p align="center"><strong>ESP32 altimeter and flight data logger for powered paragliders</strong></p>
 <p align="center">
   <a href="./EnvironmentLogger/EnvironmentLogger.ino">Arduino sketch</a>
